@@ -9,7 +9,7 @@ With a single command, anyone can run their own private Docker registry locally 
 ## Features
 
 - Official Docker Registry (`registry:2`)
-- Web UI powered by `joxit/docker-registry-ui`
+- Web UI powered by `joxit/docker-registry-ui` (https://github.com/Joxit/docker-registry-ui)
 - Persistent storage using Docker volumes
 - Easy setup with Docker Compose
 - Fully private and self-hosted
@@ -32,8 +32,8 @@ docker compose version
 
 Clone the repository:
 
-git clone https://github.com/<your-username>/<your-repo>.git  
-cd <your-repo>
+git clone https://github.com/megamouj/docker-registry.git  
+cd docker-registry
 
 Start the registry:
 
@@ -57,15 +57,15 @@ The UI allows you to browse repositories, view tags, and inspect image metadata.
 
 Tag an image:
 
-docker tag my-image:latest localhost:5000/my-image:latest
+docker tag my-image:latest localhost:5080/my-image:latest
 
 Push an image:
 
-docker push localhost:5000/my-image:latest
+docker push localhost:5080/my-image:latest
 
 Pull an image:
 
-docker pull localhost:5000/my-image:latest
+docker pull localhost:5080/my-image:latest
 
 ---
 
